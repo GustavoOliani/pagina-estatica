@@ -1,0 +1,33 @@
+{
+  "favicon": {
+    "src": null
+  },
+  "social_image": {
+    "src": null
+  },
+  "home": {
+    "hero": {
+      "src": null,
+      "width": null,
+      "height": null
+    },
+    "project": {
+      "src": null,
+      "width": null,
+      "height": null
+    },
+    "support": {
+      "src": null,
+      "width": null,
+      "height": null
+    }
+  },
+  "author": {
+    "portrait": {
+      "src": null,
+      "width": null,
+      "height": null
+    }
+  },
+  "pages": {}
+}

@@ -1,5 +1,6 @@
 {% assign locale = site.data.content[page.lang] %}
 {% assign page_content = locale[page.translation_key] %}
+{% assign assets = site.data.assets %}
 <!doctype html>
 <html lang="{{ page.lang }}">
   <head>
@@ -14,6 +15,15 @@
     <meta property="og:description" content="{{ page_content.description | escape }}">
     <meta property="og:locale" content="{{ locale.og_locale }}">
     <meta name="twitter:card" content="summary">
+    {% if assets.favicon.src %}
+    <link rel="icon" href="{{ assets.favicon.src | relative_url }}">
+    {% endif %}
+    {% if assets.social_image.src and site.url and site.url != "" %}
+    <meta property="og:image" content="{{ assets.social_image.src | absolute_url }}">
+    <meta property="og:image:alt" content="{{ locale.social_image_alt | escape }}">
+    <meta name="twitter:image" content="{{ assets.social_image.src | absolute_url }}">
+    <meta name="twitter:image:alt" content="{{ locale.social_image_alt | escape }}">
+    {% endif %}
     {% if site.url and site.url != "" %}
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">

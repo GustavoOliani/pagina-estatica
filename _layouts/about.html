@@ -3,13 +3,18 @@ layout: default
 ---
 {% assign locale = site.data.content[page.lang] %}
 {% assign copy = locale.about %}
+{% assign assets = site.data.assets %}
 <main id="main-content" class="subpage">
   <section class="page-heading" aria-labelledby="page-title">
     <p class="eyebrow">{{ copy.eyebrow | escape }}</p>
     <h1 id="page-title">{{ copy.heading | escape }}</h1>
   </section>
   <section class="prose-layout">
+    {% if assets.author.portrait.src %}
+    {% include image.html asset=assets.author.portrait alt=copy.portrait_alt class="portrait-image" loading="lazy" %}
+    {% else %}
     <div class="portrait-placeholder" aria-hidden="true"></div>
+    {% endif %}
     <div class="prose">
       <h2>{{ copy.author_heading | escape }}</h2>
       <p>{{ copy.author_text | escape }}</p>

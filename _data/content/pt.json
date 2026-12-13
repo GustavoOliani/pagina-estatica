@@ -5,6 +5,7 @@
   "language_label": "Idioma",
   "language_notice": "O idioma do seu navegador parece ser inglês.",
   "language_notice_link": "Ver esta página em inglês",
+  "social_image_alt": "Imagem de apresentação de Hallow Twine",
   "nav": {
     "label": "Navegação principal",
     "about": "Sobre o autor",
@@ -17,6 +18,9 @@
     "eyebrow": "Sistema de RPG de mesa em desenvolvimento",
     "heading": "Hallow Twine",
     "intro": "Um novo sistema de RPG de mesa está em desenvolvimento. Em breve, informações sobre a proposta, o cenário e as regras.",
+    "hero_image_alt": "Ilustração de apresentação do sistema Hallow Twine",
+    "project_image_alt": "Imagem relacionada ao projeto Hallow Twine",
+    "support_image_alt": "Imagem relacionada ao desenvolvimento de Hallow Twine",
     "about_link": "Conheça o autor",
     "project_label": "O projeto",
     "project_heading": "Sobre o sistema",
@@ -31,6 +35,7 @@
     "description": "Conheça o criador de Hallow Twine, um sistema de RPG de mesa em desenvolvimento.",
     "eyebrow": "Quem cria o sistema",
     "heading": "Sobre o autor",
+    "portrait_alt": "Retrato do autor de Hallow Twine",
     "author_heading": "O criador de Hallow Twine",
     "author_text": "O autor publicará aqui sua apresentação e contará como começou a criar este sistema de RPG de mesa.",
     "updates_link": "Veja as atualizações"
@@ -41,6 +46,7 @@
     "eyebrow": "Diário de desenvolvimento",
     "heading": "Atualizações",
     "intro": "Novidades sobre a criação do sistema de RPG de mesa Hallow Twine.",
+    "image_alt": "Imagem relacionada às atualizações de Hallow Twine",
     "list_label": "Atualizações do projeto",
     "first_heading": "Novidades em breve",
     "first_text": "As atualizações do projeto serão publicadas aqui pelo autor."

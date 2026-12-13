@@ -8,6 +8,12 @@ Edite `_data/content/pt.json` e `_data/content/en.json`. Os arquivos são indepe
 
 O link de compra/apoio está em `_config.yml` (`support_url`). Substitua o endereço de exemplo pelo Patreon ou pela loja oficial antes de publicar.
 
+## Imagens e ícones
+
+Guarde os arquivos de mídia em `assets/`: imagens das seções em `assets/images/sections/`, retrato em `assets/images/author/`, imagens extras em `assets/images/pages/`, imagem para compartilhamento social em `assets/images/social/` e favicon em `assets/icons/`. `_data/assets.json` centraliza os caminhos usados pelos layouts; os valores começam vazios para não gerar requisições para arquivos inexistentes.
+
+Ao adicionar uma imagem, preencha o caminho e as dimensões em `_data/assets.json` e atualize o texto alternativo correspondente em `_data/content/pt.json` e `_data/content/en.json`. Os layouts usam `relative_url`, então os links continuam funcionando no GitHub Pages com o `baseurl` do projeto. A imagem social e o favicon só aparecem quando seus caminhos forem definidos.
+
 ## Idiomas e SEO
 
 Português: `/`, `/sobre/` e `/atualizacoes/`. Inglês: `/en/`, `/en/about/` e `/en/updates/`. O seletor abre a tradução da página atual. Se o idioma do navegador for diferente, uma sugestão aparece sem redirecionar os buscadores.

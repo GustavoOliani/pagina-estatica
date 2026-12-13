@@ -216,6 +216,19 @@ h1,
   box-shadow: 0 0 90px rgba(153, 74, 44, 0.1);
 }
 
+.hero-image {
+  position: absolute;
+  top: 50%;
+  right: 12%;
+  width: min(35vw, 430px);
+  max-height: 90%;
+  transform: translateY(-50%);
+  border: 1px solid rgba(193, 122, 88, 0.2);
+  border-radius: 48% 52% 43% 57%;
+  object-fit: cover;
+  box-shadow: 0 0 90px rgba(153, 74, 44, 0.1);
+}
+
 .hero-art::before,
 .hero-art::after {
   position: absolute;
@@ -246,6 +259,15 @@ h1,
   margin-bottom: 25px;
   font-size: clamp(38px, 5vw, 62px);
   white-space: pre-line;
+}
+
+.section-image,
+.page-image {
+  display: block;
+  width: min(100%, 760px);
+  height: auto;
+  margin: 32px auto;
+  border: 1px solid var(--line);
 }
 
 .support-section {
@@ -351,6 +373,14 @@ h1,
   border: 1px solid var(--line);
 }
 
+.portrait-image {
+  display: block;
+  width: 100%;
+  min-height: 250px;
+  border: 1px solid var(--line);
+  object-fit: cover;
+}
+
 .prose h2,
 .update-card h2 {
   font-family: var(--serif);
@@ -429,6 +459,14 @@ h1,
     top: 62%;
     right: -15%;
     width: 75vw;
+    opacity: 0.6;
+  }
+
+  .hero-image {
+    top: 62%;
+    right: -15%;
+    width: 75vw;
+    max-height: none;
     opacity: 0.6;
   }
 

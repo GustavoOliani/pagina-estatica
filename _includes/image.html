@@ -1,0 +1,11 @@
+{% assign image = include.asset %}
+{% if image and image.src %}
+<img
+  class="{{ include.class | escape }}"
+  src="{{ image.src | relative_url }}"
+  alt="{{ include.alt | default: '' | escape }}"
+  {% if image.width %}width="{{ image.width }}"{% endif %}
+  {% if image.height %}height="{{ image.height }}"{% endif %}
+  {% if include.loading %}loading="{{ include.loading }}"{% endif %}
+  decoding="async">
+{% endif %}
