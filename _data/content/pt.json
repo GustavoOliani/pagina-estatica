@@ -13,22 +13,41 @@
     "buy": "Onde comprar ↗"
   },
   "home": {
-    "seo_title": "Hallow Twine | Sistema de RPG de mesa",
-    "description": "Conheça Hallow Twine, um sistema de RPG de mesa em desenvolvimento. Acompanhe informações oficiais e novidades do projeto.",
-    "eyebrow": "Sistema de RPG de mesa em desenvolvimento",
-    "heading": "Hallow Twine",
-    "intro": "Um novo sistema de RPG de mesa está em desenvolvimento. Em breve, informações sobre a proposta, o cenário e as regras.",
-    "hero_image_alt": "Ilustração de apresentação do sistema Hallow Twine",
-    "project_image_alt": "Imagem relacionada ao projeto Hallow Twine",
-    "support_image_alt": "Imagem relacionada ao desenvolvimento de Hallow Twine",
-    "about_link": "Conheça o autor",
-    "project_label": "O projeto",
-    "project_heading": "Sobre o sistema",
-    "project_text": "Esta seção será atualizada pelo autor com informações sobre a proposta, o cenário e as características do sistema.",
+    "seo_title": "Hallow Twine | RPG de mesa ambientado em Kotelia",
+    "description": "Explore Kotelia, um reino pastoral e sombrio onde o destino de cada alma pende por um fio. Conheça Hallow Twine, um RPG de mesa de horror e estratégia.",
+    "eyebrow": "",
+    "heading": "O fio de Hallow Twine foi cortado\ne o destino se desfia pelas pontas",
+    "intro": "Você vai ajudar a remendá-lo? Ou desfiá-lo ainda mais?",
+    "hero_cta_prompt": "Clique abaixo e...",
+    "hero_cta": "Vincule-se ao Cordium",
+    "project_label": "Boas-vindas",
+    "project_heading": "Ao reino sagrado e despedaçado de Kotelia",
+    "project_intro": "Onde o destino de cada alma pende por um fio — literalmente.",
+    "features": [
+      {
+        "heading": "Narrativa em chiaroscuro",
+        "tagline": "Em Kotelia, toda beleza esconde um horror, e toda tragédia é estranhamente bela.",
+        "text": "Imersivo, sombrio e ameaçador, mas também incrivelmente intrincado e belo, Hallow Twine desafia a velha lógica das histórias de horror e conduz seus exploradores a um mundo pastoral e singelo, ainda que terrivelmente corrompido e desolado."
+      },
+      {
+        "heading": "Pronto para jogar, de verdade",
+        "tagline": "Ambas as versões vêm com tudo de que você precisa para começar a jogar imediatamente.",
+        "text": "Criado para ser uma experiência completa e inspirado no design de jogos de mesa, oferece campanhas intuitivas e fáceis de conduzir. A caixa padrão inclui tudo de que você precisa para jogar: dados, mapas modulares, fichas de personagem, marcadores e fichas. A versão em PDF inclui tudo isso como arquivos para impressão."
+      },
+      {
+        "heading": "Complexo em sua simplicidade",
+        "tagline": "Fácil de aprender, uma obra-prima em estratégia.",
+        "text": "Intuitivo e divertido desde o começo, mas surpreendentemente desafiador e difícil de dominar. Desvende mistérios, enfrente desafios aparentemente impossíveis e lute para decidir não só o seu destino, mas também o de Kotelia."
+      }
+    ],
     "updates_link": "Acompanhe as atualizações",
-    "support_label": "Acompanhe",
-    "support_heading": "Faça parte do desenvolvimento.",
-    "support_text": "Novidades sobre Hallow Twine serão publicadas conforme o projeto avançar."
+    "project_support_cta": "Apoie o projeto",
+    "products_label": "Produtos e materiais de Hallow Twine",
+    "product_image_alts": [
+      "Caixa aberta do jogo Hallow Twine",
+      "Livro aberto exibindo um mapa de Kotelia",
+      "Livro de regras de Hallow Twine"
+    ]
   },
   "about": {
     "seo_title": "Sobre o autor | Hallow Twine — RPG de mesa",
@@ -51,5 +70,5 @@
     "first_heading": "Novidades em breve",
     "first_text": "As atualizações do projeto serão publicadas aqui pelo autor."
   },
-  "footer": "Sistema de RPG de mesa independente em desenvolvimento."
+  "footer": "Hallow Twine, Kotelia e todos os nomes e símbolos relacionados são propriedade intelectual de Bruno Ricci Santos."
 }

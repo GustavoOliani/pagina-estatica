@@ -7,20 +7,32 @@
   },
   "home": {
     "hero": {
-      "src": null,
-      "width": null,
-      "height": null
+      "src": "assets/images/sections/hero-illustration.jpg",
+      "width": 453,
+      "height": 437
     },
     "project": {
-      "src": null,
-      "width": null,
-      "height": null
+      "src": "assets/images/sections/world-background.jpg",
+      "width": 352,
+      "height": 403
     },
-    "support": {
-      "src": null,
-      "width": null,
-      "height": null
-    }
+    "products": [
+      {
+        "src": "assets/images/sections/product-box.jpg",
+        "width": 245,
+        "height": 260
+      },
+      {
+        "src": "assets/images/sections/kotelia-atlas.jpg",
+        "width": 354,
+        "height": 191
+      },
+      {
+        "src": "assets/images/sections/hallow-twine-rulebook.jpg",
+        "width": 288,
+        "height": 213
+      }
+    ]
   },
   "author": {
     "portrait": {

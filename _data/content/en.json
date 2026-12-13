@@ -13,22 +13,41 @@
     "buy": "Where to buy ↗"
   },
   "home": {
-    "seo_title": "Hallow Twine | Tabletop RPG system",
-    "description": "Discover Hallow Twine, a tabletop role-playing game system in development. Follow official project information and updates.",
-    "eyebrow": "Tabletop RPG system in development",
-    "heading": "Hallow Twine",
-    "intro": "A new tabletop role-playing game system is in development. Information about its concept, setting, and rules will be shared soon.",
-    "hero_image_alt": "Illustration introducing the Hallow Twine system",
-    "project_image_alt": "Image related to the Hallow Twine project",
-    "support_image_alt": "Image related to the development of Hallow Twine",
-    "about_link": "Meet the author",
-    "project_label": "The project",
-    "project_heading": "About the system",
-    "project_text": "The author will add information about the system's concept, setting, and features to this section.",
+    "seo_title": "Hallow Twine | Tabletop RPG set in Kotelia",
+    "description": "Explore Kotelia, a pastoral, dark kingdom where every soul's fate hangs by a thread. Discover Hallow Twine, a horror and strategy tabletop RPG.",
+    "eyebrow": "",
+    "heading": "The Hallow Twine is cut\nand fate frays at the edges",
+    "intro": "Will you help mend it? Or tatter it further?",
+    "hero_cta_prompt": "Click below and...",
+    "hero_cta": "Be Bound by the Cordium",
+    "project_label": "Welcome",
+    "project_heading": "To the Holy and Broken Kingdom of Kotelia",
+    "project_intro": "Where the fate of every soul hangs by a thread, literally.",
+    "features": [
+      {
+        "heading": "Narrative Chiaroscuro",
+        "tagline": "In Kotelia every beauty hides a horror, and every tragedy is strangely beautiful.",
+        "text": "Immersive, dark, foreboding, yet incredibly intricate and beautiful, HallowTwine comes to defy the old logic of horror storytelling, immersing its explorers in a pastoral and quaint, even if horridly tainted and forlorn."
+      },
+      {
+        "heading": "Ready to Play, Truly",
+        "tagline": "Both versions come with everything you need to start playing, right away.",
+        "text": "Built to be a complete experience, inspired by tabletop game design, with truly intuitive and easy to run campaigns, the standard box comes with everything you will ever need to play it, including dice, modular maps, character sheets, trackers and tokens. The PDF comes with all of that as printable assets."
+      },
+      {
+        "heading": "Complex in its Simplicity",
+        "tagline": "Easy to learn, a masterwork in strategy.",
+        "text": "Intuitive and fun right away, but surprisingly challenging and hard to master. Uncover mysteries, face insurmountable odds and fight to decide not only your fate, but that of Kotelia."
+      }
+    ],
     "updates_link": "Follow the updates",
-    "support_label": "Follow along",
-    "support_heading": "Be part of the development.",
-    "support_text": "News about Hallow Twine will be shared as the project progresses."
+    "project_support_cta": "Support the project",
+    "products_label": "Hallow Twine products and materials",
+    "product_image_alts": [
+      "Open Hallow Twine game box",
+      "Open book displaying a map of Kotelia",
+      "Hallow Twine rulebook"
+    ]
   },
   "about": {
     "seo_title": "About the author | Hallow Twine — tabletop RPG",
@@ -51,5 +70,5 @@
     "first_heading": "Updates coming soon",
     "first_text": "The author will share project updates here."
   },
-  "footer": "Independent tabletop RPG system in development."
+  "footer": "HallowTwine, Kotelia and all related names and symbols are the intellectual property of Bruno Ricci Santos."
 }
