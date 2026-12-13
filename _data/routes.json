@@ -1,0 +1,12 @@
+{
+  "pt": {
+    "home": "/",
+    "about": "/sobre/",
+    "updates": "/atualizacoes/"
+  },
+  "en": {
+    "home": "/en/",
+    "about": "/en/about/",
+    "updates": "/en/updates/"
+  }
+}

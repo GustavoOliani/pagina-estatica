@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign locale = site.data.content[page.lang] %}
+{% assign copy = locale.updates %}
+<main id="main-content" class="subpage">
+  <section class="page-heading" aria-labelledby="page-title">
+    <p class="eyebrow">{{ copy.eyebrow | escape }}</p>
+    <h1 id="page-title">{{ copy.heading | escape }}</h1>
+    <p class="heading-copy">{{ copy.intro | escape }}</p>
+  </section>
+  <section class="updates-list" aria-label="{{ copy.list_label | escape }}">
+    <article class="update-card">
+      <div>
+        <h2>{{ copy.first_heading | escape }}</h2>
+        <p>{{ copy.first_text | escape }}</p>
+      </div>
+    </article>
+  </section>
+</main>

@@ -1,0 +1,9 @@
+title: Hallow Twine
+description: Hallow Twine é um sistema de RPG de mesa em desenvolvimento.
+url: "https://gustavooliani.github.io"
+baseurl: "/pagina-estatica"
+support_url: "https://www.patreon.com/"
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-sitemap

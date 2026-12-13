@@ -1,0 +1,49 @@
+{% assign locale = site.data.content[page.lang] %}
+{% assign page_content = locale[page.translation_key] %}
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171511">
+    <meta name="description" content="{{ page_content.description | escape }}">
+    <title>{{ page_content.seo_title | escape }}</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:title" content="{{ page_content.seo_title | escape }}">
+    <meta property="og:description" content="{{ page_content.description | escape }}">
+    <meta property="og:locale" content="{{ locale.og_locale }}">
+    <meta name="twitter:card" content="summary">
+    {% if site.url and site.url != "" %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    {% assign translations = site.pages | where: "translation_key", page.translation_key | sort: "lang" %}
+    {% for translation in translations %}
+    <link rel="alternate" hreflang="{{ translation.lang }}" href="{{ translation.url | absolute_url }}">
+    {% if translation.lang == "pt" %}
+    <link rel="alternate" hreflang="x-default" href="{{ translation.url | absolute_url }}">
+    {% endif %}
+    {% endfor %}
+    {% endif %}
+    {% if page.translation_key == "home" and site.url and site.url != "" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": {{ site.title | jsonify }},
+        "url": {{ page.url | absolute_url | jsonify }},
+        "description": {{ page_content.description | jsonify }},
+        "inLanguage": {{ page.lang | jsonify }}
+      }
+    </script>
+    {% endif %}
+    <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+    <script src="{{ '/language-preference.js' | relative_url }}" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{{ locale.skip_link | escape }}</a>
+    {% include header.html %}
+    {{ content }}
+    {% include footer.html %}
+  </body>
+</html>

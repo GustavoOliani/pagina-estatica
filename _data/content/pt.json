@@ -1,0 +1,49 @@
+{
+  "og_locale": "pt_BR",
+  "skip_link": "Pular para o conteúdo",
+  "home_label": "Hallow Twine — início",
+  "language_label": "Idioma",
+  "language_notice": "O idioma do seu navegador parece ser inglês.",
+  "language_notice_link": "Ver esta página em inglês",
+  "nav": {
+    "label": "Navegação principal",
+    "about": "Sobre o autor",
+    "updates": "Atualizações",
+    "buy": "Onde comprar ↗"
+  },
+  "home": {
+    "seo_title": "Hallow Twine | Sistema de RPG de mesa",
+    "description": "Conheça Hallow Twine, um sistema de RPG de mesa em desenvolvimento. Acompanhe informações oficiais e novidades do projeto.",
+    "eyebrow": "Sistema de RPG de mesa em desenvolvimento",
+    "heading": "Hallow Twine",
+    "intro": "Um novo sistema de RPG de mesa está em desenvolvimento. Em breve, informações sobre a proposta, o cenário e as regras.",
+    "about_link": "Conheça o autor",
+    "project_label": "O projeto",
+    "project_heading": "Sobre o sistema",
+    "project_text": "Esta seção será atualizada pelo autor com informações sobre a proposta, o cenário e as características do sistema.",
+    "updates_link": "Acompanhe as atualizações",
+    "support_label": "Acompanhe",
+    "support_heading": "Faça parte do desenvolvimento.",
+    "support_text": "Novidades sobre Hallow Twine serão publicadas conforme o projeto avançar."
+  },
+  "about": {
+    "seo_title": "Sobre o autor | Hallow Twine — RPG de mesa",
+    "description": "Conheça o criador de Hallow Twine, um sistema de RPG de mesa em desenvolvimento.",
+    "eyebrow": "Quem cria o sistema",
+    "heading": "Sobre o autor",
+    "author_heading": "O criador de Hallow Twine",
+    "author_text": "O autor publicará aqui sua apresentação e contará como começou a criar este sistema de RPG de mesa.",
+    "updates_link": "Veja as atualizações"
+  },
+  "updates": {
+    "seo_title": "Atualizações | Hallow Twine — RPG de mesa",
+    "description": "Acompanhe novidades e atualizações sobre o desenvolvimento do sistema de RPG de mesa Hallow Twine.",
+    "eyebrow": "Diário de desenvolvimento",
+    "heading": "Atualizações",
+    "intro": "Novidades sobre a criação do sistema de RPG de mesa Hallow Twine.",
+    "list_label": "Atualizações do projeto",
+    "first_heading": "Novidades em breve",
+    "first_text": "As atualizações do projeto serão publicadas aqui pelo autor."
+  },
+  "footer": "Sistema de RPG de mesa independente em desenvolvimento."
+}

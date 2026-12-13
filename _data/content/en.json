@@ -1,0 +1,49 @@
+{
+  "og_locale": "en_US",
+  "skip_link": "Skip to content",
+  "home_label": "Hallow Twine — home",
+  "language_label": "Language",
+  "language_notice": "Your browser language appears to be Portuguese.",
+  "language_notice_link": "View this page in Portuguese",
+  "nav": {
+    "label": "Main navigation",
+    "about": "About the author",
+    "updates": "Updates",
+    "buy": "Where to buy ↗"
+  },
+  "home": {
+    "seo_title": "Hallow Twine | Tabletop RPG system",
+    "description": "Discover Hallow Twine, a tabletop role-playing game system in development. Follow official project information and updates.",
+    "eyebrow": "Tabletop RPG system in development",
+    "heading": "Hallow Twine",
+    "intro": "A new tabletop role-playing game system is in development. Information about its concept, setting, and rules will be shared soon.",
+    "about_link": "Meet the author",
+    "project_label": "The project",
+    "project_heading": "About the system",
+    "project_text": "The author will add information about the system's concept, setting, and features to this section.",
+    "updates_link": "Follow the updates",
+    "support_label": "Follow along",
+    "support_heading": "Be part of the development.",
+    "support_text": "News about Hallow Twine will be shared as the project progresses."
+  },
+  "about": {
+    "seo_title": "About the author | Hallow Twine — tabletop RPG",
+    "description": "Meet the creator of Hallow Twine, a tabletop role-playing game system in development.",
+    "eyebrow": "The creator",
+    "heading": "About the author",
+    "author_heading": "The creator of Hallow Twine",
+    "author_text": "The author will introduce themselves here and share how they began creating this tabletop RPG system.",
+    "updates_link": "See the updates"
+  },
+  "updates": {
+    "seo_title": "Updates | Hallow Twine — tabletop RPG",
+    "description": "Follow news and development updates for Hallow Twine, a tabletop role-playing game system.",
+    "eyebrow": "Development notes",
+    "heading": "Updates",
+    "intro": "News about the development of the Hallow Twine tabletop role-playing game system.",
+    "list_label": "Project updates",
+    "first_heading": "Updates coming soon",
+    "first_text": "The author will share project updates here."
+  },
+  "footer": "Independent tabletop RPG system in development."
+}
