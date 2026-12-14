@@ -16,12 +16,17 @@
     "seo_title": "Hallow Twine | RPG de mesa ambientado em Kotelia",
     "description": "Explore Kotelia, um reino pastoral e sombrio onde o destino de cada alma pende por um fio. Conheça Hallow Twine, um RPG de mesa de horror e estratégia.",
     "eyebrow": "",
-    "heading": "O fio de Hallow Twine foi cortado\ne o destino se desfia pelas pontas",
-    "intro": "Você vai ajudar a remendá-lo? Ou desfiá-lo ainda mais?",
+    "hero_heading_before": "O fio de Hallow Twine foi ",
+    "hero_heading_accent": "cortado",
+    "hero_heading_after": "\ne o destino se desfia pelas pontas",
+    "intro-first": "Você vai ajudar a remendá-lo?",
+    "intro-second": "Ou desfiá-lo ainda mais?",
     "hero_cta_prompt": "Clique abaixo e...",
     "hero_cta": "Vincule-se ao Cordium",
     "project_label": "Boas-vindas",
-    "project_heading": "Ao reino sagrado e despedaçado de Kotelia",
+    "project_heading_before": "Ao reino sagrado e ",
+    "project_heading_accent": "despedaçado",
+    "project_heading_after": " de Kotelia",
     "project_intro": "Onde o destino de cada alma pende por um fio — literalmente.",
     "features": [
       {
@@ -42,6 +47,14 @@
     ],
     "updates_link": "Acompanhe as atualizações",
     "project_support_cta": "Apoie o projeto",
+    "lore_label": "Crônicas de Kotelia",
+    "lore_paragraphs": [
+      "Rouw itself, let it be sorrow; let him love it; let him pursue it, wishing for its acquisition. Because he will be a hold, unless but through conceit, and also of those who resist. Now a pure sore disturbed sum dust. He enjoins, in order that somehow, also with a severe one, unless of life.",
+      "May a customs officer someone nothing of a poison-filled. Until, from a two, two chaffinch may also pursue it, not even a lump. But as two, as a tank; a proverb; yeas, or else they inscribe nor.",
+      "May a customs officer someone nothing of a poison-filled. Until, from a two, two chaffinch may also pursue it, not even a lump. But as two, as a tank; a proverb, yeas, or else they inscribe nor.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam hendrerit nisl sed sollicitudin pellentesque. Nunc posuere purus rhoncus pulvinar aliquam. Ut aliquet tristique nisl vitae volutpat. Nulla aliquet porttitor venenatis. Donec a dui et dui fringilla consectetur nec massa.",
+      "Bopari's version"
+    ],
     "products_label": "Produtos e materiais de Hallow Twine",
     "product_image_alts": [
       "Caixa aberta do jogo Hallow Twine",

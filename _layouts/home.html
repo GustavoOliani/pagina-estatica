@@ -3,45 +3,46 @@ layout: default
 ---
 {% assign locale = site.data.content[page.lang] %}
 {% assign copy = locale.home %}
-{% assign assets = site.data.assets %}
 <main id="main-content">
-  <section class="hero" aria-labelledby="home-title"{% if assets.home.hero.src %} style="--section-image: url('{{ assets.home.hero.src | relative_url }}')"{% endif %}>
+  <section class="hero" aria-labelledby="home-title">
+    <img class="hero-brand-mark" src="{{ '/assets/images/brand/logo.webp' | relative_url }}" alt="Hallow Twine logo" aria-hidden="true" width="180" height="180">
     <div class="hero-content">
       {% if copy.eyebrow != empty %}<p class="eyebrow">{{ copy.eyebrow | escape }}</p>{% endif %}
-      <h1 id="home-title">{{ copy.heading | escape }}</h1>
-      <p class="hero-copy">{{ copy.intro | escape }}</p>
+      {% assign hero_heading_after = copy.hero_heading_after | strip %}
+      <h1 id="home-title"><span class="hero-heading-line">{{ copy.hero_heading_before | escape }}<span class="heading-highlight">{{ copy.hero_heading_accent | escape }}</span></span><span class="hero-heading-line">{{ hero_heading_after | escape }}</span></h1>
+      <p class="hero-copy">{{ copy.intro-first | escape }}</p>
+      <p class="hero-copy">{{ copy.intro-second | escape }}</p>
       <p class="hero-cta-prompt">{{ copy.hero_cta_prompt | escape }}</p>
       <a class="button button-ribbon" href="{{ site.support_url }}" target="_blank" rel="noopener noreferrer">{{ copy.hero_cta | escape }}</a>
     </div>
-    {% unless assets.home.hero.src %}
-    <div class="hero-art" aria-hidden="true"></div>
-    {% endunless %}
   </section>
 
-  <section class="intro-section" aria-labelledby="project-title"{% if assets.home.project.src %} style="--section-image: url('{{ assets.home.project.src | relative_url }}')"{% endif %}>
-    <p class="eyebrow">{{ copy.project_label | escape }}</p>
-    <h2 id="project-title">{{ copy.project_heading | escape }}</h2>
-    <p class="body-copy">{{ copy.project_intro | escape }}</p>
-    <div class="feature-grid">
-      {% for feature in copy.features %}
-      <article class="feature-card">
-        <h3>{{ feature.heading | escape }}</h3>
-        <p class="feature-tagline">{{ feature.tagline | escape }}</p>
-        <p>{{ feature.text | escape }}</p>
-      </article>
-      {% endfor %}
+  <section class="intro-section" aria-labelledby="project-title">
+    <div class="intro-layout">
+      <div class="intro-main">
+        <p class="eyebrow">{{ copy.project_label | escape }}</p>
+        <h2 id="project-title">{{ copy.project_heading_before | escape }}<span class="heading-highlight">{{ copy.project_heading_accent | escape }}</span>{{ copy.project_heading_after | escape }}</h2>
+        <p class="body-copy">{{ copy.project_intro | escape }}</p>
+        <div class="feature-grid">
+          {% for feature in copy.features %}
+          <article class="feature-card">
+            <h3>{{ feature.heading | escape }}</h3>
+            <p class="feature-tagline">{{ feature.tagline | escape }}</p>
+            <p>{{ feature.text | escape }}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+      <aside class="intro-aside" aria-label="{{ copy.project_support_cta | escape }}">
+        <a class="button button-ribbon project-support-button" href="{{ site.support_url }}" target="_blank" rel="noopener noreferrer">{{ copy.project_support_cta | escape }}</a>
+      </aside>
     </div>
-    <a class="text-link" href="{{ site.data.routes[page.lang].updates | relative_url }}">{{ copy.updates_link | escape }} <span aria-hidden="true">↗</span></a>
-    <a class="button button-ribbon project-support-button" href="{{ site.support_url }}" target="_blank" rel="noopener noreferrer">{{ copy.project_support_cta | escape }}</a>
   </section>
 
-  <section class="products-section" aria-label="{{ copy.products_label | escape }}">
-    <div class="product-gallery">
-      {% for product in assets.home.products %}
-      {% assign product_alt = copy.product_image_alts[forloop.index0] %}
-      <figure class="product-item">
-        {% include image.html asset=product alt=product_alt class="product-image" loading="lazy" %}
-      </figure>
+  <section class="lore-section" aria-label="{{ copy.lore_label | escape }}">
+    <div class="lore-copy">
+      {% for paragraph in copy.lore_paragraphs %}
+      <p>{{ paragraph | escape }}</p>
       {% endfor %}
     </div>
   </section>

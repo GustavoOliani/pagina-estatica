@@ -16,12 +16,17 @@
     "seo_title": "Hallow Twine | Tabletop RPG set in Kotelia",
     "description": "Explore Kotelia, a pastoral, dark kingdom where every soul's fate hangs by a thread. Discover Hallow Twine, a horror and strategy tabletop RPG.",
     "eyebrow": "",
-    "heading": "The Hallow Twine is cut\nand fate frays at the edges",
-    "intro": "Will you help mend it? Or tatter it further?",
+    "hero_heading_before": "The Hallow Twine is ",
+    "hero_heading_accent": "cut",
+    "hero_heading_after": "\nand fate frays at the edges",
+    "intro-first": "Will you help mend it?",
+    "intro-second": "Or tatter it further?",
     "hero_cta_prompt": "Click below and...",
     "hero_cta": "Be Bound by the Cordium",
     "project_label": "Welcome",
-    "project_heading": "To the Holy and Broken Kingdom of Kotelia",
+    "project_heading_before": "To the Holy ",
+    "project_heading_accent": "and Broken",
+    "project_heading_after": " Kingdom of Kotelia",
     "project_intro": "Where the fate of every soul hangs by a thread, literally.",
     "features": [
       {
@@ -42,6 +47,14 @@
     ],
     "updates_link": "Follow the updates",
     "project_support_cta": "Support the project",
+    "lore_label": "Chronicles of Kotelia",
+    "lore_paragraphs": [
+      "Rouw itself, let it be sorrow; let him love it; let him pursue it, wishing for its acquisition. Because he will be a hold, unless but through conceit, and also of those who resist. Now a pure sore disturbed sum dust. He enjoins, in order that somehow, also with a severe one, unless of life.",
+      "May a customs officer someone nothing of a poison-filled. Until, from a two, two chaffinch may also pursue it, not even a lump. But as two, as a tank; a proverb; yeas, or else they inscribe nor.",
+      "May a customs officer someone nothing of a poison-filled. Until, from a two, two chaffinch may also pursue it, not even a lump. But as two, as a tank; a proverb, yeas, or else they inscribe nor.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam hendrerit nisl sed sollicitudin pellentesque. Nunc posuere purus rhoncus pulvinar aliquam. Ut aliquet tristique nisl vitae volutpat. Nulla aliquet porttitor venenatis. Donec a dui et dui fringilla consectetur nec massa.",
+      "Bopari's version"
+    ],
     "products_label": "Hallow Twine products and materials",
     "product_image_alts": [
       "Open Hallow Twine game box",

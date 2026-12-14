@@ -1,5 +1,7 @@
 {% assign locale = site.data.content[page.lang] %}
-<footer class="site-footer">
+<footer class="site-footer{% if page.translation_key == 'home' %} site-footer-home{% endif %}">
+  {% unless page.translation_key == "home" %}
   <a class="wordmark" href="{{ site.data.routes[page.lang].home | relative_url }}">HALLOW <span>TWINE</span></a>
+  {% endunless %}
   <p>{{ locale.footer | escape }}</p>
 </footer>

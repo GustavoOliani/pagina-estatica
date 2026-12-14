@@ -14,6 +14,12 @@ Guarde os arquivos de mídia em `assets/`: imagens das seções em `assets/image
 
 Ao adicionar uma imagem, preencha o caminho e as dimensões em `_data/assets.json` e atualize o texto alternativo correspondente em `_data/content/pt.json` e `_data/content/en.json`. Os layouts usam `relative_url`, então os links continuam funcionando no GitHub Pages com o `baseurl` do projeto. A imagem social e o favicon só aparecem quando seus caminhos forem definidos.
 
+Para a web, prefira WebP redimensionado para o maior tamanho em que a imagem será exibida. As imagens de `assets/images/pages/` já têm versões WebP otimizadas; use essas versões nas páginas e estilos. Os originais e as imagens de referência permanecem no repositório, mas são excluídos do site gerado.
+
+## Tipografia
+
+O site inclui Parisienne e EB Garamond em `assets/fonts/` como alternativas manuscritas e serifadas, ambas sob a licença SIL Open Font License 1.1, com as respectivas licenças no mesmo diretório. A Amsterdam Two e o Garamond dos arquivos ZIP não estão incorporados: os arquivos compactados permanecem ignorados e excluídos da publicação até que haja licença para incorporá-los e redistribuí-los.
+
 ## Idiomas e SEO
 
 Português: `/`, `/sobre/` e `/atualizacoes/`. Inglês: `/en/`, `/en/about/` e `/en/updates/`. O seletor abre a tradução da página atual. Se o idioma do navegador for diferente, uma sugestão aparece sem redirecionar os buscadores.

@@ -1,0 +1,62 @@
+{
+  "source": "assets/identidade_visual.jpeg",
+  "fonts": {
+    "script": {
+      "manual_name": "Amsterdam Two",
+      "css_family": "Parisienne",
+      "license": "SIL Open Font License 1.1",
+      "note": "Free local substitute; Amsterdam Two itself is not included.",
+      "usage": [
+        "Boas-vindas",
+        "Títulos manuscritos",
+        "Logotipo Hallow Twine",
+        "CTAs decorativos"
+      ]
+    },
+    "serif": {
+      "manual_name": "Gahmond",
+      "interpreted_name": "Garamond",
+      "css_family": "EB Garamond",
+      "license": "SIL Open Font License 1.1",
+      "note": "Open-license substitute; the downloaded archive is not included in the site.",
+      "fallback": "Times New Roman",
+      "usage": [
+        "Títulos",
+        "Subtítulos",
+        "Corpo editorial",
+        "Nomes de seções"
+      ]
+    }
+  },
+  "colors": {
+    "bronze": {
+      "hex": "#B08D57",
+      "manual_name": "Bronze / Lined Oak",
+      "usage": "Detalhes dourados, regras, títulos secundários"
+    },
+    "quarter_canterbury_clay": {
+      "hex": "#E5D2AF",
+      "usage": "Texto claro aquecido, destaque em botões e títulos"
+    },
+    "panache": {
+      "hex": "#EBF5EE",
+      "usage": "Texto principal claro"
+    },
+    "accent_red": {
+      "hex": "#9B282D",
+      "usage": "Destaques nas palavras equivalentes a “cut” e “and Broken”; estimado da imagem JPEG"
+    },
+    "young_night": {
+      "hex": "#222524",
+      "usage": "Fundo próximo do preto"
+    },
+    "deep_espresso": {
+      "hex": "#311E1E",
+      "usage": "Fundo principal"
+    },
+    "dark_chestnut": {
+      "hex": "#4B2421",
+      "usage": "Painéis e superfícies elevadas"
+    }
+  }
+}

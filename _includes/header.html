@@ -4,11 +4,19 @@
 {% assign updates_page = localized_pages | where: "translation_key", "updates" | first %}
 {% assign translations = site.pages | where: "translation_key", page.translation_key | sort: "lang" %}
 <header class="site-header">
-  <a class="wordmark" href="{{ site.data.routes[page.lang].home | relative_url }}" aria-label="{{ locale.home_label | escape }}">HALLOW <span>TWINE</span></a>
+  <a class="wordmark" href="{{ site.data.routes[page.lang].home | relative_url }}" aria-label="{{ locale.home_label | escape }}">
+    <img src="{{ '/assets/images/brand/logo.webp' | relative_url }}" alt="" width="40" height="40">
+  </a>
   <nav class="main-nav" aria-label="{{ locale.nav.label | escape }}">
-    <a href="{{ about_page.url | relative_url }}"{% if page.translation_key == "about" %} aria-current="page"{% endif %}>{{ locale.nav.about | escape }}</a>
-    <a href="{{ updates_page.url | relative_url }}"{% if page.translation_key == "updates" %} aria-current="page"{% endif %}>{{ locale.nav.updates | escape }}</a>
-    <a class="nav-buy" href="{{ site.support_url }}" target="_blank" rel="noopener noreferrer">{{ locale.nav.buy | escape }}</a>
+    <form action="{{ about_page.url | relative_url }}" method="get">
+      <button class="nav-button" type="submit"{% if page.translation_key == "about" %} aria-current="page"{% endif %}>{{ locale.nav.about | escape }}</button>
+    </form>
+    <form action="{{ updates_page.url | relative_url }}" method="get">
+      <button class="nav-button" type="submit"{% if page.translation_key == "updates" %} aria-current="page"{% endif %}>{{ locale.nav.updates | escape }}</button>
+    </form>
+    <form action="{{ site.support_url | escape }}" method="get" target="_blank" rel="noopener noreferrer">
+      <button class="nav-button nav-buy" type="submit">{{ locale.nav.buy | escape }}</button>
+    </form>
   </nav>
   <nav class="language-switch" aria-label="{{ locale.language_label | escape }}">
     {% for translation in translations %}
@@ -18,7 +26,9 @@
     {% endfor %}
   </nav>
 </header>
+{% unless page.translation_key == "home" %}
 <aside class="language-notice" id="language-notice" hidden>
   <span id="language-notice-copy">{{ locale.language_notice | escape }}</span>
   <a id="language-notice-link" href="#">{{ locale.language_notice_link | escape }}</a>
 </aside>
+{% endunless %}

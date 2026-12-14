@@ -7,3 +7,13 @@ markdown: kramdown
 permalink: pretty
 plugins:
   - jekyll-sitemap
+exclude:
+  - assets/fonts/amsterdam-two-ttf-maisfontes.2721.zip
+  - assets/fonts/Garamond-Regular.zip
+  - assets/identidade_visual.jpeg
+  - assets/land_page.jpeg
+  - "assets/images/pages/About Kotelia Background.jpg"
+  - assets/images/pages/Header_and_Footer.png
+  - assets/images/pages/Map.png
+  - "assets/images/pages/Website Hero Section.jpg"
+  - assets/images/brand/logo.png
